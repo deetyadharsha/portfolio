@@ -137,9 +137,23 @@ section.ph .lab{position:relative}
 .tall{min-height:calc(100svh - 70px);display:flex;align-items:center;padding-top:120px!important}
 .tall .col{width:100%}
 </style>
+<style>
+.hon>a{display:block;position:relative;text-decoration:none;background:var(--card);border-radius:16px;padding:18px 130px 18px 22px;font:700 19px/1.3 "Inter Tight",sans-serif;letter-spacing:-.015em;min-height:84px;transition:transform .2s,box-shadow .2s}
+.hon>a:hover{transform:translateY(-2px);box-shadow:0 12px 26px -18px rgba(70,38,25,.5)}
+.hon>a:focus-visible{outline:2px solid var(--rgd);outline-offset:3px}
+.hon>a small{display:block;font:400 14.5px Inter,sans-serif;color:var(--mute);margin-top:4px;letter-spacing:0}
+.hon .ht{position:absolute;right:48px;top:50%;transform:translateY(-50%);width:72px;border-radius:8px;overflow:hidden;background:#fff}.hon .ht img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hon .ar{position:absolute;right:20px;top:50%;transform:translateY(-50%);font-style:normal;color:var(--rg);font-size:20px;transition:transform .2s}.hon>a:hover .ar{transform:translate(4px,-50%)}
+@media(max-width:600px){.hon>a{padding-right:56px}.hon .ht{display:none}}
+.aw-h h1{font-size:clamp(38px,6.5vw,72px)!important;max-width:16ch}
+.bk{display:inline-block;color:#fff;text-decoration:none;font-size:14px;font-weight:600;margin-bottom:22px;position:relative;opacity:.9}.bk:hover{opacity:1}
+.awd p{font-size:18px;line-height:1.75}.awd .pill{margin-top:6px}
+.awi{margin-top:30px;border-radius:16px;background:var(--beige);padding:clamp(10px,2vw,18px);cursor:zoom-in}.awi img{aspect-ratio:auto!important;object-fit:contain!important;max-height:70vh;width:auto;max-width:100%;margin:0 auto;border-radius:8px;box-shadow:0 12px 30px -16px rgba(0,0,0,.35)}
+.awn{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;margin-top:34px;padding-top:18px;border-top:1px solid var(--line);font-size:15px;font-weight:600}.awn a{text-decoration:none;color:var(--rgd)}.awn a:hover{color:var(--ink)}
+</style>
 </head>
 <body>
-<header id="hd"><div class="bar"><a class="brand" href="#home">deetya dharsha</a><nav class="nv" id="nv"><a href="#home" data-v="home">home</a><a href="#experience" data-v="experience">experience</a><a href="#projects" data-v="projects">projects</a><a href="#about" data-v="about">about</a><a href="#contact" data-v="contact">contact</a><a class="cvp" href="assets/Deetya-Dharsha-CV.pdf" target="_blank" rel="noopener">résumé ↓</a></nav></div></header>
+<header id="hd"><div class="bar"><a class="brand" href="#home">deetya dharsha</a><nav class="nv" id="nv"><a href="#home" data-v="home">home</a><a href="#experience" data-v="experience">experience</a><a href="#projects" data-v="projects">projects</a><a href="#about" data-v="about">about</a><a href="#honors" data-v="honors">honors</a><a href="#contact" data-v="contact">contact</a><a class="cvp" href="assets/Deetya-Dharsha-CV.pdf" target="_blank" rel="noopener">résumé ↓</a></nav></div></header>
 <main>
 <div class="view" data-view="home">
 <section class="hero rg" id="top" style="padding:0">
@@ -166,7 +180,7 @@ section.ph .lab{position:relative}
   <div class="abt">
    <p class="lead">i'm an engineer who can’t leave a question alone, which is mostly a good thing.</p>
    <p>I’m a Mechanical Engineering student at <a class="hl" href="#about">UMass Amherst</a>, in the Riccio College of Engineering and a RISE Scholar. Right now I’m an <a class="hl" href="#experience">undergraduate researcher</a> studying how copper surfaces restructure at the nanoscale during electrochemical nitrate reduction.</p>
-   <p>Before that, I built a mathematical model of an atomic clock to detect gravitational redshift with the <a class="hl" href="#projects">Cambridge Centre for International Research</a>, which earned a <a class="hl" href="#about">CREST Gold Award</a>. I compared algae species that pull heavy metals out of water and presented it at a national seminar as the only high-school student among PhD researchers, and I researched 4D expandable bandages with <a class="hl" href="#projects">The Knowledge Society</a>.</p>
+   <p>Before that, I built a mathematical model of an atomic clock to detect gravitational redshift with the <a class="hl" href="#projects">Cambridge Centre for International Research</a>, which earned a <a class="hl" href="#honor-crest-gold">CREST Gold Award</a>. I compared algae species that pull heavy metals out of water and presented it at a national seminar as the only high-school student among PhD researchers, and I researched 4D expandable bandages with <a class="hl" href="#projects">The Knowledge Society</a>.</p>
    <p>The part I love most is the messy middle, where an idea on paper turns into a model, a measurement or something you can hold. I work in SolidWorks, CAD and computational modeling, and I keep finding engineering in unexpected places: physics, medicine, clean water.</p>
    <p>Building. Inventing. Understanding. That’s the reason I keep going.</p>
    <div class="facts"><div><b>Based in</b>Amherst, Massachusetts</div><div><b>Studying</b>B.S. Mechanical Engineering, May 2030</div><div><b>Now</b>Undergraduate researcher, UMass</div></div>
@@ -211,7 +225,7 @@ section.ph .lab{position:relative}
 </div></section>
 </div>
 <div class="view" data-view="about" hidden>
-<section class="ph rg"><div class="col"><span class="lab" style="color:#fff">Education, skills & honors</span><h1>about</h1></div></section>
+<section class="ph rg"><div class="col"><span class="lab" style="color:#fff">Education & skills</span><h1>about</h1></div></section>
 <section id="education" class="w"><div class="col">
  <span class="lab">Education</span>
  <h2>education</h2>
@@ -234,20 +248,10 @@ section.ph .lab{position:relative}
   <div><h3>Research</h3><div class="tags"><span>Scientific research</span><span>Data analysis</span><span>Quantitative modeling</span></div></div>
  </div>
 </div></section>
-<section id="honors" class="w"><div class="col">
- <span class="lab">Honors &amp; awards</span>
- <h2>honors &amp; awards</h2>
- <div class="hon">
-  <div>CREST Gold Award<small>British Science Association · atomic clock frequency shifts to detect gravitational redshift</small><button class="zb ht" data-z="assets/img/crest-gold.jpg" aria-label="View certificate"><img src="assets/img/crest-gold.jpg" alt="" loading="lazy"></button></div>
-  <div>CCIR STEM Scholarship<small>Cambridge Centre for International Research</small><button class="zb ht" data-z="assets/img/ccir-letter.jpg" aria-label="View certificate"><img src="assets/img/ccir-letter.jpg" alt="" loading="lazy"></button></div>
-  <div>CCIR Student Research Winter Symposium 2025<small>Presenter</small><button class="zb ht" data-z="assets/img/ccir-winter-symposium.jpg" aria-label="View certificate"><img src="assets/img/ccir-winter-symposium.jpg" alt="" loading="lazy"></button></div>
-  <div>MOES National Seminar SBPCAR 2025<small>Presenter · Sathyabama Institute of Science and Technology, June 2025</small><button class="zb ht" data-z="assets/img/moes-sbpcar-2025.jpg" aria-label="View certificate"><img src="assets/img/moes-sbpcar-2025.jpg" alt="" loading="lazy"></button></div>
-  <div>AFS Global STEM Accelerators<small>Full scholarship recipient</small></div>
-  <div>SheFi Scholar<small>Season 16</small></div>
-  <div>International Astronomical Search Collaboration<small>Participant, May–June 2025 · analysed Pan-STARRS telescope data in Astrometrica and submitted observation reports to the Minor Planet Center</small><button class="zb ht" data-z="assets/img/iasc.jpg" aria-label="View certificate"><img src="assets/img/iasc.jpg" alt="" loading="lazy"></button></div>
- </div>
-</div></section>
+
 </div>
+<div class="view" data-view="honors" hidden><section class="ph rg"><div class="col"><span class="lab" style="color:#fff">Honors &amp; awards</span><h1>honors</h1></div></section><section class="w" style="min-height:52vh"><div class="col"><div class="hon" id="honlist"></div></div></section></div>
+<div class="view" data-view="award" hidden><section class="ph rg aw-h"><div class="col"><a class="bk" href="#honors">← all honors</a><span class="lab" style="color:#fff" id="awk"></span><h1 id="awt"></h1></div></section><section class="w" style="min-height:48vh"><div class="col" id="awb"></div></section></div>
 <div class="view" data-view="contact" hidden>
 <section id="connect-s" class="rg cn2 tall"><div class="col">
  <span class="lab">Connect</span>
@@ -269,11 +273,22 @@ section.ph .lab{position:relative}
 const $=id=>document.getElementById(id);
 const hd=$('hd');
 const onS=()=>hd.classList.toggle('s',scrollY>(cur==='home'?innerHeight*.75:180));addEventListener('scroll',onS,{passive:true});
+const HON=[
+ {id:'crest-gold',t:'CREST Gold Award',k:'British Science Association · September 2025',img:'crest-gold.jpg',s:'British Science Association',d:['Awarded the CREST Gold Award by the British Science Association for my project “Using Atomic Clock Frequency Shifts to Detect Gravitational Redshift”, on 6 September 2025.','CREST Gold is the British Science Association’s highest level of the CREST Awards for student-led research projects.'],l:['#projects','See the atomic clock project']},
+ {id:'ccir-stem-scholarship',t:'CCIR STEM Scholarship',k:'Cambridge Centre for International Research · Summer 2024',img:'ccir-letter.jpg',s:'Cambridge Centre for International Research',d:['Admitted to the Cambridge Future Scholar Programme for Dr Damián Pitalúa-García’s research course, Quantum Physics: Information, Foundations and Gravity (Centre for Quantum Information and Foundations, DAMTP, University of Cambridge).','Awarded the CCIR STEM Scholarship, which only about the top 40% of admitted applicants received in the Summer 2024 round.'],l:['#projects','See the atomic clock project']},
+ {id:'ccir-winter-symposium',t:'CCIR Student Research Winter Symposium 2025',k:'Presenter · 6 December 2025',img:'ccir-winter-symposium.jpg',s:'Presenter',d:['Presented my research on atomic clocks and gravitational redshift, virtually, at the CCIR Student Research Winter Symposium 2025, hosted by the Cambridge Centre for International Research.'],l:['#projects','See the atomic clock project']},
+ {id:'moes-sbpcar-2025',t:'MOES National Seminar SBPCAR 2025',k:'Presenter · 11–12 June 2025',img:'moes-sbpcar-2025.jpg',s:'Presenter · Sathyabama Institute of Science and Technology, June 2025',d:['Presented my algal biosorption research at the Ministry of Earth Sciences–sponsored National Seminar “Sustainable Blue Planet: Conservation, Augmentation and Remediation (SBPCAR 2025)”, organised by the Centre for Ocean Research, Sathyabama Institute of Science and Technology, Chennai.','I was the only high-school presenter among PhD researchers.'],l:['#projects','See the algae project']},
+ {id:'afs-global-stem',t:'AFS Global STEM Accelerators',k:'Full scholarship recipient',s:'Full scholarship recipient',d:['Selected for AFS Global STEM Accelerators as a full scholarship recipient.']},
+ {id:'shefi-scholar',t:'SheFi Scholar',k:'Season 16',s:'Season 16',d:['Selected as a SheFi Scholar in Season 16.']},
+ {id:'iasc',t:'International Astronomical Search Collaboration',k:'Participant · May–June 2025',img:'iasc.jpg',s:'Participant, May–June 2025 · NASA-affiliated asteroid search',d:['Through the International Astronomical Search Collaboration (IASC), a NASA-affiliated citizen science initiative, I analysed real telescope data from Pan-STARRS in Astrometrica to identify potential near-Earth objects and main-belt asteroids.','I measured celestial coordinates, tracked object motion and submitted observation reports to the Minor Planet Center, working in the Umbra Explorers team alongside undergraduate students.']}];
+$('honlist').innerHTML=HON.map(h=>`<a href="#honor-${h.id}">${h.t}<small>${h.s}</small>${h.img?`<span class="ht"><img src="assets/img/${h.img}" alt="" loading="lazy"></span>`:''}<i class="ar">→</i></a>`).join('');
+function showAward(h){$('awk').textContent=h.k;$('awt').textContent=h.t;
+ $('awb').innerHTML=`<div class="awd">${h.d.map(x=>`<p>${x}</p>`).join('')}${h.l?`<a class="pill l" href="${h.l[0]}">${h.l[1]} →</a>`:''}</div>${h.img?`<button class="zb awi" data-z="assets/img/${h.img}" aria-label="Enlarge: ${h.t} certificate"><img src="assets/img/${h.img}" alt="${h.t} certificate"></button>`:''}<div class="awn">${(()=>{const i=HON.indexOf(h),n=HON[(i+1)%HON.length];return `<a href="#honors">← all honors</a><a href="#honor-${n.id}">next: ${n.t} →</a>`})()}</div>`;}
 let cur='home';
-const route=()=>{let v=(location.hash||'#home').slice(1);if(v==='work')v='experience';if(!['home','experience','projects','about','contact'].includes(v))v='home';cur=v;
+const route=()=>{let v=(location.hash||'#home').slice(1);if(v==='work')v='experience';let aw=null;if(v.startsWith('honor-')){aw=HON.find(h=>h.id===v.slice(6));v=aw?'award':'honors'}if(!['home','experience','projects','about','honors','award','contact'].includes(v))v='home';if(aw)showAward(aw);cur=v;
  document.querySelectorAll('.view').forEach(x=>x.hidden=x.dataset.view!==v);
- document.querySelectorAll('#nv a[data-v]').forEach(a=>a.classList.toggle('on',a.dataset.v===v));
- scrollTo(0,0);onS();document.title=(v==='home'?'':v.charAt(0).toUpperCase()+v.slice(1)+' — ')+'Deetya Dharsha — Mechanical Engineering, UMass Amherst'};
+ document.querySelectorAll('#nv a[data-v]').forEach(a=>a.classList.toggle('on',a.dataset.v===(v==='award'?'honors':v)));
+ scrollTo(0,0);onS();document.title=(v==='home'?'':(aw?aw.t:v.charAt(0).toUpperCase()+v.slice(1))+' — ')+'Deetya Dharsha — Mechanical Engineering, UMass Amherst'};
 addEventListener('hashchange',route);route();
 const lb=$('lb');document.addEventListener('click',ev=>{const z=ev.target.closest('.zb');if(z){$('lbi').src=z.dataset.z;$('lbi').alt=z.getAttribute('aria-label')||'';lb.showModal();return}if(ev.target.id==='lbx'||ev.target===lb)lb.close()});
 }
