@@ -12,10 +12,10 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fff;--beige:#f3efe8;--pink:#f8e3e8;--card:#f3efe8;--ink:#2a1f1a;--mute:#6e5c54;--soft:#9c8a80;--line:#e6dcd6;--rg:#9c705d;--rgd:#6f4a3a}
+:root{--bg:#fff;--beige:#f3efe8;--card:#f3efe8;--ink:#2a1f1a;--mute:#6e5c54;--soft:#9c8a80;--line:#e6dcd6;--rg:#9c705d;--rgd:#6f4a3a}
 .rg{background:radial-gradient(ellipse 60% 55% at 50% 8%,rgba(255,244,236,.55),rgba(255,244,236,0) 70%),linear-gradient(100deg,#6f4a3a 0%,#94695a 20%,#c69c88 40%,#dcb8a5 50%,#c39885 60%,#986d5b 80%,#6f4a3a 100%);position:relative}
 .rg::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.35;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-section.b{background:var(--beige);--card:#fff}section.p{background:var(--pink);--card:#fff}section.w{background:#fff;--card:var(--beige)}
+section.b{background:var(--beige);--card:#fff}section.p{background:#fff;--card:var(--beige)}section.w{background:#fff;--card:var(--beige)}
 section{padding-bottom:clamp(56px,8vw,88px)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
@@ -124,8 +124,8 @@ footer .col{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 .ab{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.9fr);gap:clamp(28px,5vw,60px);align-items:start}
 .abt p{font-size:18px;line-height:1.75}
 .abt .lead{font:600 clamp(20px,2.2vw,24px)/1.5 "Inter Tight",Inter,sans-serif;letter-spacing:-.01em;margin-bottom:22px}
-.hl{background:var(--pink);color:var(--rgd);text-decoration:none;font-weight:600;padding:2px 6px;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone;transition:background .2s}
-.hl:hover{background:#f0c9d3}
+.hl{color:var(--rgd);text-decoration:none;font-weight:600;border-bottom:1.5px solid var(--rg);transition:color .2s,border-color .2s}
+.hl:hover{color:var(--ink);border-color:var(--ink)}
 .abp{display:grid;gap:22px}.abp figure{margin:0}.abp img{width:100%;border-radius:16px;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%}
 .abp figure:last-child img{aspect-ratio:1}
 .abp figcaption{font-style:italic;color:var(--mute);font-size:15px;margin-top:10px}
@@ -139,7 +139,7 @@ section.ph .lab{position:relative}
 </style>
 </head>
 <body>
-<header id="hd"><div class="bar"><a class="brand" href="#home">deetya dharsha</a><nav class="nv" id="nv"><a href="#home" data-v="home">home</a><a href="#work" data-v="work">work</a><a href="#about" data-v="about">about</a><a href="#contact" data-v="contact">contact</a><a class="cvp" href="assets/Deetya-Dharsha-CV.pdf" target="_blank" rel="noopener">résumé ↓</a></nav></div></header>
+<header id="hd"><div class="bar"><a class="brand" href="#home">deetya dharsha</a><nav class="nv" id="nv"><a href="#home" data-v="home">home</a><a href="#experience" data-v="experience">experience</a><a href="#projects" data-v="projects">projects</a><a href="#about" data-v="about">about</a><a href="#contact" data-v="contact">contact</a><a class="cvp" href="assets/Deetya-Dharsha-CV.pdf" target="_blank" rel="noopener">résumé ↓</a></nav></div></header>
 <main>
 <div class="view" data-view="home">
 <section class="hero rg" id="top" style="padding:0">
@@ -165,8 +165,8 @@ section.ph .lab{position:relative}
  <div class="ab">
   <div class="abt">
    <p class="lead">i'm an engineer who can’t leave a question alone, which is mostly a good thing.</p>
-   <p>I’m a Mechanical Engineering student at <a class="hl" href="#about">UMass Amherst</a>, in the Riccio College of Engineering and a RISE Scholar. Right now I’m an <a class="hl" href="#work">undergraduate researcher</a> studying how copper surfaces restructure at the nanoscale during electrochemical nitrate reduction.</p>
-   <p>Before that, I built a mathematical model of an atomic clock to detect gravitational redshift with the <a class="hl" href="#work">Cambridge Centre for International Research</a>, which earned a <a class="hl" href="#about">CREST Gold Award</a>. I compared algae species that pull heavy metals out of water and presented it at a national seminar as the only high-school student among PhD researchers, and I researched 4D expandable bandages with <a class="hl" href="#work">The Knowledge Society</a>.</p>
+   <p>I’m a Mechanical Engineering student at <a class="hl" href="#about">UMass Amherst</a>, in the Riccio College of Engineering and a RISE Scholar. Right now I’m an <a class="hl" href="#experience">undergraduate researcher</a> studying how copper surfaces restructure at the nanoscale during electrochemical nitrate reduction.</p>
+   <p>Before that, I built a mathematical model of an atomic clock to detect gravitational redshift with the <a class="hl" href="#projects">Cambridge Centre for International Research</a>, which earned a <a class="hl" href="#about">CREST Gold Award</a>. I compared algae species that pull heavy metals out of water and presented it at a national seminar as the only high-school student among PhD researchers, and I researched 4D expandable bandages with <a class="hl" href="#projects">The Knowledge Society</a>.</p>
    <p>The part I love most is the messy middle, where an idea on paper turns into a model, a measurement or something you can hold. I work in SolidWorks, CAD and computational modeling, and I keep finding engineering in unexpected places: physics, medicine, clean water.</p>
    <p>Building. Inventing. Understanding. That’s the reason I keep going.</p>
    <div class="facts"><div><b>Based in</b>Amherst, Massachusetts</div><div><b>Studying</b>B.S. Mechanical Engineering, May 2030</div><div><b>Now</b>Undergraduate researcher, UMass</div></div>
@@ -176,14 +176,10 @@ section.ph .lab{position:relative}
    <figure><img src="assets/img/lab5.jpg" alt="Flasks of algae cultures from Deetya's biosorption experiments"><figcaption>and this is my lab bench, mid algae experiment</figcaption></figure>
   </div>
  </div>
- <div class="go"><a class="pill" href="#work">See my work →</a><a class="pill l" href="#contact">Get in touch</a></div>
+ <div class="go"><a class="pill" href="#experience">My experience →</a><a class="pill l" href="#projects">My projects</a><a class="pill l" href="#contact">Get in touch</a></div>
 </div></section>
 </div>
-<div class="view" data-view="work" hidden>
-<section class="ph rg"><div class="col"><span class="lab" style="color:#fff">Experience & projects</span><h1>work</h1></div></section>
-<section id="experience" class="w"><div class="col">
- <span class="lab">Experience</span>
- <h2>experience</h2>
+<div class="view" data-view="experience" hidden><section class="ph rg"><div class="col"><span class="lab" style="color:#fff">Research & work</span><h1>experience</h1></div></section><section id="experience" class="b" style="min-height:52vh"><div class="col">
  <ul class="tl">
   <li><div class="h"><h3>Undergraduate Researcher</h3><time>Sep 2026 – Present</time></div>
    <div class="o">University of Massachusetts Amherst · Mentor: Ms. Alexandra Zagalansky</div>
@@ -191,9 +187,8 @@ section.ph .lab{position:relative}
    <div class="tags" style="margin-top:12px"><span>Electrochemistry</span><span>Materials science</span><span>Catalysis</span><span>Nanoscale surfaces</span></div></li>
  </ul>
 </div></section>
-<section id="projects" class="b"><div class="col">
- <span class="lab">Projects &amp; research</span>
- <h2>projects</h2>
+</div>
+<div class="view" data-view="projects" hidden><section class="ph rg"><div class="col"><span class="lab" style="color:#fff">Projects & research</span><h1>projects</h1></div></section><section id="projects" class="b"><div class="col">
  <ul class="tl">
   <li><div class="h"><h3>4D Expandable Bandages for Healthcare</h3><time>Dec 2025 – Jun 2026</time></div>
    <div class="o">The Knowledge Society</div>
@@ -230,7 +225,7 @@ section.ph .lab{position:relative}
  </div>
  <p class="cw"><b>Relevant coursework:</b> Calculus I · Introduction to Mechanical and Industrial Engineering · Physics 151</p>
 </div></section>
-<section id="skills" class="p"><div class="col">
+<section id="skills" class="b"><div class="col">
  <span class="lab">Technical skills</span>
  <h2>skills</h2>
  <div class="sk">
@@ -239,7 +234,7 @@ section.ph .lab{position:relative}
   <div><h3>Research</h3><div class="tags"><span>Scientific research</span><span>Data analysis</span><span>Quantitative modeling</span></div></div>
  </div>
 </div></section>
-<section id="honors" class="b"><div class="col">
+<section id="honors" class="w"><div class="col">
  <span class="lab">Honors &amp; awards</span>
  <h2>honors &amp; awards</h2>
  <div class="hon">
@@ -275,7 +270,7 @@ const $=id=>document.getElementById(id);
 const hd=$('hd');
 const onS=()=>hd.classList.toggle('s',scrollY>(cur==='home'?innerHeight*.75:180));addEventListener('scroll',onS,{passive:true});
 let cur='home';
-const route=()=>{let v=(location.hash||'#home').slice(1);if(!['home','work','about','contact'].includes(v))v='home';cur=v;
+const route=()=>{let v=(location.hash||'#home').slice(1);if(v==='work')v='experience';if(!['home','experience','projects','about','contact'].includes(v))v='home';cur=v;
  document.querySelectorAll('.view').forEach(x=>x.hidden=x.dataset.view!==v);
  document.querySelectorAll('#nv a[data-v]').forEach(a=>a.classList.toggle('on',a.dataset.v===v));
  scrollTo(0,0);onS();document.title=(v==='home'?'':v.charAt(0).toUpperCase()+v.slice(1)+' — ')+'Deetya Dharsha — Mechanical Engineering, UMass Amherst'};
