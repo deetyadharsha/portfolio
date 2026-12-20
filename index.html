@@ -12,7 +12,11 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f3f1ec;--card:#e9e5dc;--ink:#141414;--mute:#5b5853;--soft:#8c877f;--line:#dcd7cc}
+:root{--bg:#fff;--beige:#f3efe8;--pink:#f8e3e8;--card:#f3efe8;--ink:#2a1f1a;--mute:#6e5c54;--soft:#9c8a80;--line:#e6dcd6;--rg:#9c705d;--rgd:#6f4a3a}
+.rg{background:radial-gradient(ellipse 60% 55% at 50% 8%,rgba(255,244,236,.55),rgba(255,244,236,0) 70%),linear-gradient(100deg,#6f4a3a 0%,#94695a 20%,#c69c88 40%,#dcb8a5 50%,#c39885 60%,#986d5b 80%,#6f4a3a 100%);position:relative}
+.rg::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.35;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+section.b{background:var(--beige);--card:#fff}section.p{background:var(--pink);--card:#fff}section.w{background:#fff;--card:var(--beige)}
+section{padding-bottom:clamp(56px,8vw,88px)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip}
@@ -20,8 +24,8 @@ a{color:inherit}img{display:block;max-width:100%}
 h1,h2,h3{font-family:"Inter Tight",Inter,sans-serif;margin:0;letter-spacing:-.03em;line-height:1.1}
 h2{font-size:clamp(30px,4.4vw,40px);font-weight:800;margin-bottom:22px}
 .col{max-width:780px;margin:0 auto;padding:0 22px}
-section{padding:clamp(56px,8vw,88px) 0 0}
-.lab{display:block;font-size:12.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
+section{padding:clamp(56px,8vw,88px) 0}
+.lab{display:block;font-size:12.5px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--rg);margin-bottom:10px}
 p{margin:0 0 18px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
 </style>
@@ -30,39 +34,35 @@ p{margin:0 0 18px}
 
 <style>
 header{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s,box-shadow .3s}
-header.s{background:rgba(243,241,236,.92);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
-header .bar{max-width:1200px;margin:0 auto;height:64px;padding:0 22px;display:flex;align-items:center;justify-content:space-between}
-.brand{font:800 19px "Inter Tight",sans-serif;letter-spacing:-.03em;text-decoration:none;color:#fff}
-header.s .brand,header.s .mb{color:var(--ink)}
-.mb{background:none;border:0;color:#fff;width:44px;height:44px;display:grid;place-items:center;cursor:pointer}
-.mb svg{width:24px;height:24px}
-.mb:focus-visible,.brand:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:6px}
-#menu{position:fixed;inset:0;z-index:30;background:var(--bg);display:none;flex-direction:column;padding:12px 22px}
-#menu.o{display:flex}
-#menu .top{display:flex;justify-content:space-between;align-items:center;height:52px}
-#menu .x{background:none;border:0;font-size:32px;width:44px;height:44px;cursor:pointer;line-height:1}
-#menu nav{display:flex;flex-direction:column;max-width:780px;width:100%;margin:28px auto 0}
-#menu nav a{font:800 clamp(32px,6vw,52px)/1.25 "Inter Tight",sans-serif;letter-spacing:-.03em;text-decoration:none}
-#menu nav a:hover,#menu nav a:focus-visible{color:var(--mute)}
+header.s{background:rgba(255,255,255,.94);backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+header .bar{max-width:1200px;margin:0 auto;min-height:64px;padding:0 22px;display:flex;align-items:center;gap:22px}
+.brand{font:800 19px "Inter Tight",sans-serif;letter-spacing:-.03em;text-decoration:none;color:#fff;margin-right:auto;white-space:nowrap}
+.nv{display:flex;gap:clamp(14px,2vw,26px);overflow-x:auto;scrollbar-width:none}
+.nv::-webkit-scrollbar{display:none}
+.nv a{flex:none;text-decoration:none;font-size:14.5px;font-weight:600;color:rgba(255,255,255,.88);padding:8px 0;border-bottom:2px solid transparent}
+.nv a:hover{color:#fff}
+header.s .brand{color:var(--ink)}header.s .nv a{color:var(--mute)}header.s .nv a:hover,header.s .nv a.on{color:var(--ink)}
+header.s .nv a.on{border-color:var(--rg)}
+.brand:focus-visible,.nv a:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:4px}
+@media(max-width:760px){header .bar{flex-wrap:wrap;gap:0;padding-top:12px}.brand{width:100%}.nv{width:100%;padding-bottom:6px}}
 </style>
-<header id="hd"><div class="bar"><a class="brand" href="#top">deetya dharsha</a><button class="mb" id="mo" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></header>
-<div id="menu" role="dialog" aria-label="Menu"><div class="top"><span class="brand" style="color:var(--ink)">deetya dharsha</span><button class="x" id="mx" aria-label="Close menu">×</button></div>
-<nav><a href="#about">about</a><a href="#experience">experience</a><a href="#projects">projects</a><a href="#education">education</a><a href="#skills">skills</a><a href="#honors">honors</a><a href="#connect">connect</a></nav></div>
+<header id="hd"><div class="bar"><a class="brand" href="#top">deetya dharsha</a><nav class="nv" id="nv"><a href="#about">about</a><a href="#experience">experience</a><a href="#projects">projects</a><a href="#education">education</a><a href="#skills">skills</a><a href="#honors">honors</a><a href="#connect">connect</a></nav></div></header>
 
 <style>
-.hero{position:relative;height:min(100svh,900px);min-height:560px;display:grid;place-items:center;text-align:center;color:#fff;overflow:hidden;background:#1d1f22}
+.hero{position:relative;height:min(100svh,900px);min-height:560px;display:grid;place-items:center;text-align:center;color:#fff;overflow:hidden}
 .hero svg.bp{position:absolute;inset:0;width:100%;height:100%}
-.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 55%,rgba(29,31,34,.15),rgba(29,31,34,.85) 75%)}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 60%,rgba(70,40,28,0),rgba(70,40,28,.35) 80%)}
+.hero h1{text-shadow:0 2px 28px rgba(70,38,25,.45)}.hero p{text-shadow:0 1px 12px rgba(70,38,25,.7)}
 .hero .t{position:relative;z-index:1;padding:0 22px}
 .hero h1{font-size:clamp(46px,9vw,104px);font-weight:800;letter-spacing:-.045em;line-height:.98}
 .hero p{margin:22px auto 0;font-size:clamp(15px,1.8vw,18px);font-weight:500;opacity:.9;max-width:44ch}
 .spin{transform-origin:50% 50%;animation:sp 60s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
 </style>
-<section class="hero" id="top" style="padding:0">
+<section class="hero rg" id="top" style="padding:0">
 <svg class="bp" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
  <defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#fff" stroke-opacity=".06"/></pattern><pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#fff" stroke-opacity=".1"/></pattern></defs>
  <rect width="1200" height="800" fill="url(#g)"/><rect width="1200" height="800" fill="url(#G)"/>
- <g fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="1.2">
+ <g fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.2">
   <g class="spin" style="transform-origin:930px 250px"><circle cx="930" cy="250" r="120"/><circle cx="930" cy="250" r="96"/><circle cx="930" cy="250" r="30"/>
    <path d="M930 130v-20M930 390v-20M810 250h-20M1070 250h-20M845 165l-14-14M1015 335l14 14M845 335l-14 14M1015 165l14-14" stroke-width="6"/></g>
   <path d="M930 110v-30M930 420v-30M790 250h-30M1100 250h-30" stroke-dasharray="4 4"/>
@@ -84,7 +84,7 @@ header.s .brand,header.s .mb{color:var(--ink)}
 .facts b{display:block;font:700 16px "Inter Tight",sans-serif;letter-spacing:-.01em;margin-bottom:2px}
 @media(max-width:600px){.facts{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section id="about"><div class="col">
+<section id="about" class="w"><div class="col">
  <span class="lab">About me</span>
  <h2>hello, i'm deetya.</h2>
  <p>I’m a Mechanical Engineering freshman at the University of Massachusetts Amherst, in the Riccio College of Engineering and a RISE Scholar. I work in SolidWorks and computational engineering, and I’m most interested in where engineering meets other fields: physics, materials and medicine.</p>
@@ -103,14 +103,14 @@ header.s .brand,header.s .mb{color:var(--ink)}
 .tl p{margin:0;font-size:16px}
 .tl ul{margin:8px 0 0;padding-left:20px;font-size:16px}
 .tl .lk{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
-.pill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;font-size:15px;transition:transform .2s,background .2s}
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 20px;border-radius:999px;background:var(--rgd);color:#fff;text-decoration:none;font-weight:600;font-size:15px;transition:transform .2s,background .2s}
 .pill span{opacity:.6;font-weight:400}
-.pill:hover{transform:translateY(-2px);background:#333}
+.pill:hover{transform:translateY(-2px);background:var(--ink)}
 .pill:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
-.pill.l{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1.5px var(--ink)}.pill.l:hover{background:var(--ink);color:#fff}
+.pill.l{background:transparent;color:var(--rgd);box-shadow:inset 0 0 0 1.5px var(--rgd)}.pill.l:hover{background:var(--rgd);color:#fff}
 .pill.s{min-height:38px;font-size:14px;padding:0 16px}
 </style>
-<section id="experience"><div class="col">
+<section id="experience" class="p"><div class="col">
  <span class="lab">Experience</span>
  <h2>experience</h2>
  <ul class="tl">
@@ -121,7 +121,7 @@ header.s .brand,header.s .mb{color:var(--ink)}
  </ul>
 </div></section>
 
-<section id="projects"><div class="col">
+<section id="projects" class="b"><div class="col">
  <span class="lab">Projects &amp; research</span>
  <h2>projects</h2>
  <ul class="tl">
@@ -147,14 +147,14 @@ header.s .brand,header.s .mb{color:var(--ink)}
 
 <style>
 .ed{display:grid;gap:14px}
-.ed>div{border-top:1.5px solid var(--ink);padding-top:16px}
+.ed>div{border-top:1.5px solid var(--rg);padding-top:16px}
 .ed .h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;align-items:baseline}
 .ed h3{font-size:21px;font-weight:700}.ed time{font-size:14px;color:var(--mute)}
 .ed .o{color:var(--mute);font-size:15px;margin:2px 0 8px}
 .ed ul{margin:0;padding-left:20px;font-size:16px}
 .cw{margin-top:22px;font-size:16px}.cw b{font-weight:600}
 </style>
-<section id="education"><div class="col">
+<section id="education" class="w"><div class="col">
  <span class="lab">Education</span>
  <h2>education</h2>
  <div class="ed">
@@ -174,7 +174,7 @@ header.s .brand,header.s .mb{color:var(--ink)}
 .tags{display:flex;flex-wrap:wrap;gap:8px}
 .tags span{background:var(--card);border-radius:999px;padding:8px 16px;font-size:15px;font-weight:500}
 </style>
-<section id="skills"><div class="col">
+<section id="skills" class="p"><div class="col">
  <span class="lab">Technical skills</span>
  <h2>skills</h2>
  <div class="sk">
@@ -189,7 +189,7 @@ header.s .brand,header.s .mb{color:var(--ink)}
 .hon div{background:var(--card);border-radius:16px;padding:18px 22px;font:700 19px/1.3 "Inter Tight",sans-serif;letter-spacing:-.015em}
 .hon small{display:block;font:400 14.5px Inter,sans-serif;color:var(--mute);margin-top:4px;letter-spacing:0}
 </style>
-<section id="honors"><div class="col">
+<section id="honors" class="b"><div class="col">
  <span class="lab">Honors &amp; awards</span>
  <h2>honors &amp; awards</h2>
  <div class="hon">
@@ -205,6 +205,7 @@ header.s .brand,header.s .mb{color:var(--ink)}
 
 <style>
 .cn{display:flex;flex-wrap:wrap;gap:10px}
+.cn2{color:#fff}.cn2 .lab{color:#fff;opacity:.85}.cn2 h2{text-shadow:0 2px 18px rgba(80,45,30,.3)}.cn2 p{color:#fff!important;text-shadow:0 1px 10px rgba(70,38,25,.6)}.cn2 .pill{background:#fff;color:var(--rgd)}.cn2 .pill span{opacity:.7}.cn2 .pill:hover{background:var(--ink);color:#fff}.cn2 .pill.l{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px #fff}.cn2 .col{position:relative;z-index:1}
 .gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0 4px}.gal.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
 .gal figure{margin:0}.gal figcaption{font-size:12.5px;line-height:1.35;color:var(--mute);margin-top:6px}
 .zb{display:block;width:100%;padding:0;border:0;background:#fff;border-radius:12px;overflow:hidden;cursor:zoom-in}
@@ -217,10 +218,10 @@ header.s .brand,header.s .mb{color:var(--ink)}
 #lb{border:0;padding:0;background:transparent;max-width:min(1000px,94vw);max-height:92vh}#lb::backdrop{background:rgba(20,20,20,.8)}
 #lb img{max-width:100%;max-height:86vh;border-radius:10px;display:block;margin:auto}
 #lb button{position:fixed;top:16px;right:20px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;font-size:26px;cursor:pointer}
-footer{margin-top:90px;padding:28px 0;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+footer{margin-top:0;background:var(--beige);padding:28px 0;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
 footer .col{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 </style>
-<section id="connect"><div class="col">
+<section id="connect" class="rg cn2"><div class="col">
  <span class="lab">Connect</span>
  <h2>let's connect</h2>
  <p style="color:var(--mute)">Open to research positions, internships and engineering opportunities.</p>
@@ -236,12 +237,11 @@ footer .col{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 <script>
 {
 const $=id=>document.getElementById(id);
-const hd=$('hd'),menu=$('menu');
+const hd=$('hd');
 const onS=()=>hd.classList.toggle('s',scrollY>innerHeight*.75);addEventListener('scroll',onS,{passive:true});onS();
-$('mo').onclick=()=>{menu.classList.add('o');$('mx').focus()};
-$('mx').onclick=()=>{menu.classList.remove('o');$('mo').focus()};
-menu.addEventListener('click',ev=>{if(ev.target.closest('nav a'))menu.classList.remove('o')});
-addEventListener('keydown',ev=>{if(ev.key==='Escape')menu.classList.remove('o')});
+const links=[...document.querySelectorAll('#nv a')];
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)links.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+x.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
+document.querySelectorAll('section[id]').forEach(sec=>io.observe(sec));
 const lb=$('lb');document.addEventListener('click',ev=>{const z=ev.target.closest('.zb');if(z){$('lbi').src=z.dataset.z;$('lbi').alt=z.getAttribute('aria-label')||'';lb.showModal();return}if(ev.target.id==='lbx'||ev.target===lb)lb.close()});
 }
 </script>
