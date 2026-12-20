@@ -29,8 +29,6 @@ section{padding:clamp(56px,8vw,88px) 0}
 p{margin:0 0 18px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
 </style>
-</head>
-<body>
 
 <style>
 header{position:fixed;inset:0 0 auto;z-index:20;transition:background .3s,box-shadow .3s}
@@ -42,12 +40,10 @@ header .bar{max-width:1200px;margin:0 auto;min-height:64px;padding:0 22px;displa
 .nv a{flex:none;text-decoration:none;font-size:14.5px;font-weight:600;color:rgba(255,255,255,.88);padding:8px 0;border-bottom:2px solid transparent}
 .nv a:hover{color:#fff}
 header.s .brand{color:var(--ink)}header.s .nv a{color:var(--mute)}header.s .nv a:hover,header.s .nv a.on{color:var(--ink)}
-header.s .nv a.on{border-color:var(--rg)}
+.nv a.on{border-color:rgba(255,255,255,.9)}header.s .nv a.on{border-color:var(--rg)}
 .brand:focus-visible,.nv a:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:4px}
 @media(max-width:760px){header .bar{flex-wrap:wrap;gap:0;padding-top:12px}.brand{width:100%}.nv{width:100%;padding-bottom:6px}}
 </style>
-<header id="hd"><div class="bar"><a class="brand" href="#top">deetya dharsha</a><nav class="nv" id="nv"><a href="#about">about</a><a href="#experience">experience</a><a href="#projects">projects</a><a href="#education">education</a><a href="#skills">skills</a><a href="#honors">honors</a><a href="#connect">connect</a></nav></div></header>
-
 <style>
 .hero{position:relative;height:min(100svh,900px);min-height:560px;display:grid;place-items:center;text-align:center;color:#fff;overflow:hidden}
 .hero svg.bp{position:absolute;inset:0;width:100%;height:100%}
@@ -58,24 +54,6 @@ header.s .nv a.on{border-color:var(--rg)}
 .hero p{margin:22px auto 0;font-size:clamp(15px,1.8vw,18px);font-weight:500;opacity:.9;max-width:44ch}
 .spin{transform-origin:50% 50%;animation:sp 60s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
 </style>
-<section class="hero rg" id="top" style="padding:0">
-<svg class="bp" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
- <defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#fff" stroke-opacity=".06"/></pattern><pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#fff" stroke-opacity=".1"/></pattern></defs>
- <rect width="1200" height="800" fill="url(#g)"/><rect width="1200" height="800" fill="url(#G)"/>
- <g fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.2">
-  <g class="spin" style="transform-origin:930px 250px"><circle cx="930" cy="250" r="120"/><circle cx="930" cy="250" r="96"/><circle cx="930" cy="250" r="30"/>
-   <path d="M930 130v-20M930 390v-20M810 250h-20M1070 250h-20M845 165l-14-14M1015 335l14 14M845 335l-14 14M1015 165l14-14" stroke-width="6"/></g>
-  <path d="M930 110v-30M930 420v-30M790 250h-30M1100 250h-30" stroke-dasharray="4 4"/>
-  <ellipse cx="270" cy="560" rx="150" ry="52"/><ellipse cx="270" cy="560" rx="150" ry="52" transform="rotate(60 270 560)"/><ellipse cx="270" cy="560" rx="150" ry="52" transform="rotate(-60 270 560)"/><circle cx="270" cy="560" r="10"/>
-  <path d="M80 140h260v120H80z M80 200h260 M210 140v120" stroke-dasharray="2 5"/>
-  <path d="M640 690 l120 -60 l120 60 l-120 60z M640 690v-80 l120-60 v80 M880 690v-80 l-120-60" stroke-opacity=".2"/>
-  <text x="96" y="128" fill="#fff" fill-opacity=".35" stroke="none" font-family="Inter" font-size="12" letter-spacing="2">FIG. 1 · ASSEMBLY</text>
-  <text x="820" y="440" fill="#fff" fill-opacity=".35" stroke="none" font-family="Inter" font-size="12" letter-spacing="2">Ø 240 · GEAR</text>
- </g>
-</svg>
-<div class="t"><h1>Building.<br>Inventing.<br>Understanding.</h1><p>Mechanical Engineering · University of Massachusetts Amherst · RISE Scholar</p></div>
-</section>
-
 <style>
 .ph{margin:34px 0 0}.ph img{border-radius:18px;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:50% 22%}
 .ph figcaption{font-style:italic;color:var(--mute);font-size:15px;margin-top:10px}
@@ -84,15 +62,6 @@ header.s .nv a.on{border-color:var(--rg)}
 .facts b{display:block;font:700 16px "Inter Tight",sans-serif;letter-spacing:-.01em;margin-bottom:2px}
 @media(max-width:600px){.facts{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section id="about" class="w"><div class="col">
- <span class="lab">About me</span>
- <h2>hello, i'm deetya.</h2>
- <p>I’m a Mechanical Engineering freshman at the University of Massachusetts Amherst, in the Riccio College of Engineering and a RISE Scholar. I work in SolidWorks and computational engineering, and I’m most interested in where engineering meets other fields: physics, materials and medicine.</p>
- <p>Since 2024 I’ve built a mathematical model of an atomic clock to detect gravitational redshift, compared algae species for cleaning heavy metals from water, researched 4D expandable materials for medical bandages, and now investigate how copper surfaces restructure at the nanoscale during electrochemical nitrate reduction as an undergraduate researcher.</p>
- <div class="facts"><div><b>Based in</b>Amherst, Massachusetts</div><div><b>Studying</b>B.S. Mechanical Engineering, expected May 2030</div><div><b>Now</b>Undergraduate researcher, UMass Amherst</div></div>
- <figure class="ph"><img src="assets/portrait.jpg" alt="Portrait of Deetya Dharsha"><figcaption>this is me</figcaption></figure>
-</div></section>
-
 <style>
 .tl{list-style:none;margin:0;padding:0}
 .tl>li{background:var(--card);border-radius:18px;padding:22px 24px;margin-bottom:14px}
@@ -110,7 +79,109 @@ header.s .nv a.on{border-color:var(--rg)}
 .pill.l{background:transparent;color:var(--rgd);box-shadow:inset 0 0 0 1.5px var(--rgd)}.pill.l:hover{background:var(--rgd);color:#fff}
 .pill.s{min-height:38px;font-size:14px;padding:0 16px}
 </style>
-<section id="experience" class="p"><div class="col">
+<style>
+.ed{display:grid;gap:14px}
+.ed>div{border-top:1.5px solid var(--rg);padding-top:16px}
+.ed .h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;align-items:baseline}
+.ed h3{font-size:21px;font-weight:700}.ed time{font-size:14px;color:var(--mute)}
+.ed .o{color:var(--mute);font-size:15px;margin:2px 0 8px}
+.ed ul{margin:0;padding-left:20px;font-size:16px}
+.cw{margin-top:22px;font-size:16px}.cw b{font-weight:600}
+</style>
+<style>
+.sk{display:grid;gap:18px}
+.sk h3{font-size:14px;font-weight:600;font-family:Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
+.tags{display:flex;flex-wrap:wrap;gap:8px}
+.tags span{background:var(--card);border-radius:999px;padding:8px 16px;font-size:15px;font-weight:500}
+</style>
+<style>
+.hon{display:grid;gap:12px}
+.hon div{background:var(--card);border-radius:16px;padding:18px 22px;font:700 19px/1.3 "Inter Tight",sans-serif;letter-spacing:-.015em}
+.hon small{display:block;font:400 14.5px Inter,sans-serif;color:var(--mute);margin-top:4px;letter-spacing:0}
+</style>
+<style>
+.cn{display:flex;flex-wrap:wrap;gap:10px}
+.cn2{color:#fff}.cn2 .lab{color:#fff;opacity:.85}.cn2 h2{text-shadow:0 2px 18px rgba(80,45,30,.3)}.cn2 p{color:#fff!important;text-shadow:0 1px 10px rgba(70,38,25,.6)}.cn2 .pill{background:#fff;color:var(--rgd)}.cn2 .pill span{opacity:.7}.cn2 .pill:hover{background:var(--ink);color:#fff}.cn2 .pill.l{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px #fff}.cn2 .col{position:relative;z-index:1}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0 4px}.gal.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.gal figure{margin:0}.gal figcaption{font-size:12.5px;line-height:1.35;color:var(--mute);margin-top:6px}
+.zb{display:block;width:100%;padding:0;border:0;background:#fff;border-radius:12px;overflow:hidden;cursor:zoom-in}
+.zb img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .3s}.zb:hover img{transform:scale(1.04)}
+.zb:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.pts{margin:12px 0 0;padding-left:20px;font-size:15.5px}.pts li{margin:3px 0}
+.hon>div{position:relative;padding-right:110px!important;min-height:84px}
+.ht{position:absolute;right:14px;top:50%;transform:translateY(-50%);width:80px}.ht img{aspect-ratio:4/3;object-fit:cover}
+@media(max-width:600px){.gal,.gal.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.hon>div{padding-right:22px!important}.ht{position:static;transform:none;margin-top:10px;width:120px}}
+#lb{border:0;padding:0;background:transparent;max-width:min(1000px,94vw);max-height:92vh}#lb::backdrop{background:rgba(20,20,20,.8)}
+#lb img{max-width:100%;max-height:86vh;border-radius:10px;display:block;margin:auto}
+#lb button{position:fixed;top:16px;right:20px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;font-size:26px;cursor:pointer}
+footer{margin-top:0;background:var(--beige);padding:28px 0;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
+footer .col{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+</style>
+<style>
+.cvp{box-shadow:inset 0 0 0 1.5px currentColor;border-radius:999px;padding:7px 16px!important;border-bottom:0!important}
+.col.wide{max-width:1040px}
+.hi{font-size:clamp(40px,6vw,64px)!important;margin-bottom:28px!important}
+.ab{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.9fr);gap:clamp(28px,5vw,60px);align-items:start}
+.abt p{font-size:18px;line-height:1.75}
+.abt .lead{font:600 clamp(20px,2.2vw,24px)/1.5 "Inter Tight",Inter,sans-serif;letter-spacing:-.01em;margin-bottom:22px}
+.hl{background:var(--pink);color:var(--rgd);text-decoration:none;font-weight:600;padding:2px 6px;border-radius:4px;box-decoration-break:clone;-webkit-box-decoration-break:clone;transition:background .2s}
+.hl:hover{background:#f0c9d3}
+.abp{display:grid;gap:22px}.abp figure{margin:0}.abp img{width:100%;border-radius:16px;aspect-ratio:3/4;object-fit:cover;object-position:50% 20%}
+.abp figure:last-child img{aspect-ratio:1}
+.abp figcaption{font-style:italic;color:var(--mute);font-size:15px;margin-top:10px}
+.go{display:flex;flex-wrap:wrap;gap:10px;margin-top:36px}
+@media(max-width:760px){.ab{grid-template-columns:minmax(0,1fr)}.abp{grid-template-columns:1fr 1fr;gap:12px}.abp img{aspect-ratio:3/4!important}}
+section.ph{padding:clamp(120px,16vw,170px) 0 clamp(40px,6vw,64px);color:#fff}
+section.ph h1{font-size:clamp(56px,10vw,112px);font-weight:800;letter-spacing:-.045em;text-shadow:0 2px 24px rgba(70,38,25,.4);position:relative}
+section.ph .lab{position:relative}
+.tall{min-height:calc(100svh - 70px);display:flex;align-items:center;padding-top:120px!important}
+.tall .col{width:100%}
+</style>
+</head>
+<body>
+<header id="hd"><div class="bar"><a class="brand" href="#home">deetya dharsha</a><nav class="nv" id="nv"><a href="#home" data-v="home">home</a><a href="#work" data-v="work">work</a><a href="#about" data-v="about">about</a><a href="#contact" data-v="contact">contact</a><a class="cvp" href="assets/Deetya-Dharsha-CV.pdf" target="_blank" rel="noopener">résumé ↓</a></nav></div></header>
+<main>
+<div class="view" data-view="home">
+<section class="hero rg" id="top" style="padding:0">
+<svg class="bp" viewBox="0 0 1200 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+ <defs><pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#fff" stroke-opacity=".06"/></pattern><pattern id="G" width="120" height="120" patternUnits="userSpaceOnUse"><path d="M120 0H0V120" fill="none" stroke="#fff" stroke-opacity=".1"/></pattern></defs>
+ <rect width="1200" height="800" fill="url(#g)"/><rect width="1200" height="800" fill="url(#G)"/>
+ <g fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="1.2">
+  <g class="spin" style="transform-origin:930px 250px"><circle cx="930" cy="250" r="120"/><circle cx="930" cy="250" r="96"/><circle cx="930" cy="250" r="30"/>
+   <path d="M930 130v-20M930 390v-20M810 250h-20M1070 250h-20M845 165l-14-14M1015 335l14 14M845 335l-14 14M1015 165l14-14" stroke-width="6"/></g>
+  <path d="M930 110v-30M930 420v-30M790 250h-30M1100 250h-30" stroke-dasharray="4 4"/>
+  <ellipse cx="270" cy="560" rx="150" ry="52"/><ellipse cx="270" cy="560" rx="150" ry="52" transform="rotate(60 270 560)"/><ellipse cx="270" cy="560" rx="150" ry="52" transform="rotate(-60 270 560)"/><circle cx="270" cy="560" r="10"/>
+  <path d="M80 140h260v120H80z M80 200h260 M210 140v120" stroke-dasharray="2 5"/>
+  <path d="M640 690 l120 -60 l120 60 l-120 60z M640 690v-80 l120-60 v80 M880 690v-80 l-120-60" stroke-opacity=".2"/>
+  <text x="96" y="128" fill="#fff" fill-opacity=".35" stroke="none" font-family="Inter" font-size="12" letter-spacing="2">FIG. 1 · ASSEMBLY</text>
+  <text x="820" y="440" fill="#fff" fill-opacity=".35" stroke="none" font-family="Inter" font-size="12" letter-spacing="2">Ø 240 · GEAR</text>
+ </g>
+</svg>
+<div class="t"><h1>Building.<br>Inventing.<br>Understanding.</h1><p>Mechanical Engineering · University of Massachusetts Amherst · RISE Scholar</p></div>
+</section>
+<section id="intro" class="w"><div class="col wide">
+ <span class="lab">About me</span>
+ <h2 class="hi">hello, i'm deetya.</h2>
+ <div class="ab">
+  <div class="abt">
+   <p class="lead">i'm an engineer who can’t leave a question alone, which is mostly a good thing.</p>
+   <p>I’m a Mechanical Engineering student at <a class="hl" href="#about">UMass Amherst</a>, in the Riccio College of Engineering and a RISE Scholar. Right now I’m an <a class="hl" href="#work">undergraduate researcher</a> studying how copper surfaces restructure at the nanoscale during electrochemical nitrate reduction.</p>
+   <p>Before that, I built a mathematical model of an atomic clock to detect gravitational redshift with the <a class="hl" href="#work">Cambridge Centre for International Research</a>, which earned a <a class="hl" href="#about">CREST Gold Award</a>. I compared algae species that pull heavy metals out of water and presented it at a national seminar as the only high-school student among PhD researchers, and I researched 4D expandable bandages with <a class="hl" href="#work">The Knowledge Society</a>.</p>
+   <p>The part I love most is the messy middle, where an idea on paper turns into a model, a measurement or something you can hold. I work in SolidWorks, CAD and computational modeling, and I keep finding engineering in unexpected places: physics, medicine, clean water.</p>
+   <p>Building. Inventing. Understanding. That’s the reason I keep going.</p>
+   <div class="facts"><div><b>Based in</b>Amherst, Massachusetts</div><div><b>Studying</b>B.S. Mechanical Engineering, May 2030</div><div><b>Now</b>Undergraduate researcher, UMass</div></div>
+  </div>
+  <div class="abp">
+   <figure><img src="assets/portrait.jpg" alt="Deetya Dharsha"><figcaption>this is me</figcaption></figure>
+   <figure><img src="assets/img/lab5.jpg" alt="Flasks of algae cultures from Deetya's biosorption experiments"><figcaption>and this is my lab bench, mid algae experiment</figcaption></figure>
+  </div>
+ </div>
+ <div class="go"><a class="pill" href="#work">See my work →</a><a class="pill l" href="#contact">Get in touch</a></div>
+</div></section>
+</div>
+<div class="view" data-view="work" hidden>
+<section class="ph rg"><div class="col"><span class="lab" style="color:#fff">Experience & projects</span><h1>work</h1></div></section>
+<section id="experience" class="w"><div class="col">
  <span class="lab">Experience</span>
  <h2>experience</h2>
  <ul class="tl">
@@ -120,7 +191,6 @@ header.s .nv a.on{border-color:var(--rg)}
    <div class="tags" style="margin-top:12px"><span>Electrochemistry</span><span>Materials science</span><span>Catalysis</span><span>Nanoscale surfaces</span></div></li>
  </ul>
 </div></section>
-
 <section id="projects" class="b"><div class="col">
  <span class="lab">Projects &amp; research</span>
  <h2>projects</h2>
@@ -144,16 +214,9 @@ header.s .nv a.on{border-color:var(--rg)}
    <div class="lk"><a class="pill s l" href="https://assets.pubpub.org/81ogbup2/Book%20of%20Abstract%20Conference%20Proceedings-41767297790079.pdf" target="_blank" rel="noopener">Abstract (p. 59) ↗</a><a class="pill s l" href="https://www.youtube.com/watch?v=PkAwbD7b87w" target="_blank" rel="noopener">CCIR Spotlight video ↗</a></div></li>
  </ul>
 </div></section>
-
-<style>
-.ed{display:grid;gap:14px}
-.ed>div{border-top:1.5px solid var(--rg);padding-top:16px}
-.ed .h{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 16px;align-items:baseline}
-.ed h3{font-size:21px;font-weight:700}.ed time{font-size:14px;color:var(--mute)}
-.ed .o{color:var(--mute);font-size:15px;margin:2px 0 8px}
-.ed ul{margin:0;padding-left:20px;font-size:16px}
-.cw{margin-top:22px;font-size:16px}.cw b{font-weight:600}
-</style>
+</div>
+<div class="view" data-view="about" hidden>
+<section class="ph rg"><div class="col"><span class="lab" style="color:#fff">Education, skills & honors</span><h1>about</h1></div></section>
 <section id="education" class="w"><div class="col">
  <span class="lab">Education</span>
  <h2>education</h2>
@@ -167,13 +230,6 @@ header.s .nv a.on{border-color:var(--rg)}
  </div>
  <p class="cw"><b>Relevant coursework:</b> Calculus I · Introduction to Mechanical and Industrial Engineering · Physics 151</p>
 </div></section>
-
-<style>
-.sk{display:grid;gap:18px}
-.sk h3{font-size:14px;font-weight:600;font-family:Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-bottom:10px}
-.tags{display:flex;flex-wrap:wrap;gap:8px}
-.tags span{background:var(--card);border-radius:999px;padding:8px 16px;font-size:15px;font-weight:500}
-</style>
 <section id="skills" class="p"><div class="col">
  <span class="lab">Technical skills</span>
  <h2>skills</h2>
@@ -183,12 +239,6 @@ header.s .nv a.on{border-color:var(--rg)}
   <div><h3>Research</h3><div class="tags"><span>Scientific research</span><span>Data analysis</span><span>Quantitative modeling</span></div></div>
  </div>
 </div></section>
-
-<style>
-.hon{display:grid;gap:12px}
-.hon div{background:var(--card);border-radius:16px;padding:18px 22px;font:700 19px/1.3 "Inter Tight",sans-serif;letter-spacing:-.015em}
-.hon small{display:block;font:400 14.5px Inter,sans-serif;color:var(--mute);margin-top:4px;letter-spacing:0}
-</style>
 <section id="honors" class="b"><div class="col">
  <span class="lab">Honors &amp; awards</span>
  <h2>honors &amp; awards</h2>
@@ -202,26 +252,9 @@ header.s .nv a.on{border-color:var(--rg)}
   <div>International Astronomical Search Collaboration<small>Participant, May–June 2025 · analysed Pan-STARRS telescope data in Astrometrica and submitted observation reports to the Minor Planet Center</small><button class="zb ht" data-z="assets/img/iasc.jpg" aria-label="View certificate"><img src="assets/img/iasc.jpg" alt="" loading="lazy"></button></div>
  </div>
 </div></section>
-
-<style>
-.cn{display:flex;flex-wrap:wrap;gap:10px}
-.cn2{color:#fff}.cn2 .lab{color:#fff;opacity:.85}.cn2 h2{text-shadow:0 2px 18px rgba(80,45,30,.3)}.cn2 p{color:#fff!important;text-shadow:0 1px 10px rgba(70,38,25,.6)}.cn2 .pill{background:#fff;color:var(--rgd)}.cn2 .pill span{opacity:.7}.cn2 .pill:hover{background:var(--ink);color:#fff}.cn2 .pill.l{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px #fff}.cn2 .col{position:relative;z-index:1}
-.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:16px 0 4px}.gal.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
-.gal figure{margin:0}.gal figcaption{font-size:12.5px;line-height:1.35;color:var(--mute);margin-top:6px}
-.zb{display:block;width:100%;padding:0;border:0;background:#fff;border-radius:12px;overflow:hidden;cursor:zoom-in}
-.zb img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .3s}.zb:hover img{transform:scale(1.04)}
-.zb:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
-.pts{margin:12px 0 0;padding-left:20px;font-size:15.5px}.pts li{margin:3px 0}
-.hon>div{position:relative;padding-right:110px!important;min-height:84px}
-.ht{position:absolute;right:14px;top:50%;transform:translateY(-50%);width:80px}.ht img{aspect-ratio:4/3;object-fit:cover}
-@media(max-width:600px){.gal,.gal.g4{grid-template-columns:repeat(2,minmax(0,1fr))}.hon>div{padding-right:22px!important}.ht{position:static;transform:none;margin-top:10px;width:120px}}
-#lb{border:0;padding:0;background:transparent;max-width:min(1000px,94vw);max-height:92vh}#lb::backdrop{background:rgba(20,20,20,.8)}
-#lb img{max-width:100%;max-height:86vh;border-radius:10px;display:block;margin:auto}
-#lb button{position:fixed;top:16px;right:20px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;font-size:26px;cursor:pointer}
-footer{margin-top:0;background:var(--beige);padding:28px 0;border-top:1px solid var(--line);font-size:14px;color:var(--mute)}
-footer .col{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
-</style>
-<section id="connect" class="rg cn2"><div class="col">
+</div>
+<div class="view" data-view="contact" hidden>
+<section id="connect-s" class="rg cn2 tall"><div class="col">
  <span class="lab">Connect</span>
  <h2>let's connect</h2>
  <p style="color:var(--mute)">Open to research positions, internships and engineering opportunities.</p>
@@ -231,6 +264,8 @@ footer .col{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
   <a class="pill l" href="assets/Deetya-Dharsha-CV.pdf" target="_blank" rel="noopener">Download CV (PDF) ↓</a>
  </div>
 </div></section>
+</div>
+</main>
 <footer><div class="col"><span>© 2026 Deetya Dharsha</span><span>Amherst, Massachusetts</span></div></footer>
 
 <dialog id="lb" aria-label="Image"><button id="lbx" aria-label="Close">×</button><img id="lbi" alt=""></dialog>
@@ -238,10 +273,13 @@ footer .col{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
 {
 const $=id=>document.getElementById(id);
 const hd=$('hd');
-const onS=()=>hd.classList.toggle('s',scrollY>innerHeight*.75);addEventListener('scroll',onS,{passive:true});onS();
-const links=[...document.querySelectorAll('#nv a')];
-const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting)links.forEach(l=>l.classList.toggle('on',l.getAttribute('href')==='#'+x.target.id))}),{rootMargin:'-45% 0px -50% 0px'});
-document.querySelectorAll('section[id]').forEach(sec=>io.observe(sec));
+const onS=()=>hd.classList.toggle('s',scrollY>(cur==='home'?innerHeight*.75:180));addEventListener('scroll',onS,{passive:true});
+let cur='home';
+const route=()=>{let v=(location.hash||'#home').slice(1);if(!['home','work','about','contact'].includes(v))v='home';cur=v;
+ document.querySelectorAll('.view').forEach(x=>x.hidden=x.dataset.view!==v);
+ document.querySelectorAll('#nv a[data-v]').forEach(a=>a.classList.toggle('on',a.dataset.v===v));
+ scrollTo(0,0);onS();document.title=(v==='home'?'':v.charAt(0).toUpperCase()+v.slice(1)+' — ')+'Deetya Dharsha — Mechanical Engineering, UMass Amherst'};
+addEventListener('hashchange',route);route();
 const lb=$('lb');document.addEventListener('click',ev=>{const z=ev.target.closest('.zb');if(z){$('lbi').src=z.dataset.z;$('lbi').alt=z.getAttribute('aria-label')||'';lb.showModal();return}if(ev.target.id==='lbx'||ev.target===lb)lb.close()});
 }
 </script>
